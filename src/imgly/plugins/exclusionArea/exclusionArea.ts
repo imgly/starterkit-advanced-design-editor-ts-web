@@ -63,7 +63,7 @@ export class ExclusionAreaAssetSource implements EditorPlugin {
     });
 
     cesdk.ui.insertOrderComponent(
-      { in: 'ly.img.dock', before: 'ly.img.spacer.layers' },
+      { in: 'ly.img.dock', before: 'ly.img.spacer' },
       {
         id: 'ly.img.assetLibrary.dock',
         key: SOURCE_ID,
